@@ -1,0 +1,15 @@
+{
+  "id": "kr.co.nalssittara.app",
+  "name": "날씨따라 코디",
+  "short_name": "날씨따라코디",
+  "lang": "ko",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#f26b4e",
+  "background_color": "#f6f8fb",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
